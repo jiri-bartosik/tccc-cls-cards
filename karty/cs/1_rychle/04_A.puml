@@ -1,0 +1,11 @@
+@startuml
+!include ../jazyk.puml
+$karta("A", "Dýchací cesty")
+$krok("Mluví a dýchá?", "Nech ho v poloze, která mu vyhovuje. Klidně vsedě a v předklonu.")
+$krok("Vidíš překážku?", "Odstraň jen to, co vidíš.")
+$krok("Bezvědomí:", "zotavovací poloha, hlava v záklonu, brada od hrudníku.")
+$krok("Nedýchá dostatečně?", "Zvaž NPA a dýchej vakem (BVM).")
+$krok("Kontroluj znovu", "po každém přesunu.")
+$pozor("Chrčí, bublá nebo má rozbitý obličej a nelepší se? Hned medik.")
+$detail("A.1, A.2")
+@enduml

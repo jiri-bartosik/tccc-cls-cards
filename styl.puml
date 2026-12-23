@@ -1,0 +1,135 @@
+' ============================================================================
+'  VZHLED VŠECH KARET – barvy, písmo, šířka. Texty karet jsou ve složce karty/.
+' ============================================================================
+
+' --- Barvy písmen (první parametr $karta) -----------------------------------
+!function $barva($kod)
+!$p = %substr($kod, 0, 1)
+!if ($p == "M")
+!return "#C62828"
+!elseif ($p == "A")
+!return "#1976A5"
+!elseif ($p == "R")
+!return "#4E7A3A"
+!elseif ($p == "C")
+!return "#D8590B"
+!elseif ($p == "H")
+!return "#6A3D8F"
+!elseif ($p == "P" || $p == "W" || $p == "S")
+!return "#00796B"
+!endif
+!return "#37474F"
+!endfunction
+
+' --- Šířka textu a velikost písma (nastaví $karta podle typu karty) ----------
+!$SIRKA_RYCHLA = 340
+!$SIRKA_DETAIL = 500
+!$PISMO = 14
+!$CISLO = 0
+
+skinparam dpi 300
+!procedure $vzhled($barva, $sirka)
+!$text = $sirka - 14
+<style>
+document { BackGroundColor white ; Margin 0 ; Padding 0 }
+activityDiagram {
+  activity {
+    FontSize $PISMO
+    FontColor #1B1F23
+    BackGroundColor #F3F5F6
+    LineColor #F3F5F6
+    RoundCorner 12
+    MinimumWidth $sirka
+    MaximumWidth $text
+    Padding 7
+  }
+  arrow { LineColor #B0BEC5 ; LineThickness 1 }
+  .hlavicka { BackGroundColor $barva ; LineColor $barva ; FontColor white }
+  .kdy    { BackGroundColor white ; LineColor $barva ; LineThickness 1.5 }
+  .pozor  { BackGroundColor #FFE9B8 ; LineColor #F59E0B ; LineThickness 1.5 }
+  .chyby  { BackGroundColor #FDE7E7 ; LineColor #FDE7E7 }
+  .tip    { BackGroundColor #E3F1E6 ; LineColor #E3F1E6 }
+  .medik  { BackGroundColor #DADFE3 ; LineColor #DADFE3 }
+  .volne  { BackGroundColor white ; LineColor white ; HorizontalAlignment center }
+}
+</style>
+!endprocedure
+
+' ============================================================================
+'  STAVEBNICE – z těchto řádků se skládá každá karta
+' ============================================================================
+' $barva_jako: písmeno, jehož barvu použít ("X" = šedá), jinak podle kódu
+!procedure $karta($kod, $nazev, $barva_jako="")
+!if ($barva_jako != "")
+!$b = $barva($barva_jako)
+!else
+!$b = $barva($kod)
+!endif
+!if (%strpos($kod, ".") > 0)
+$vzhled($b, $SIRKA_DETAIL)
+!else
+$vzhled($b, $SIRKA_RYCHLA)
+!endif
+:<size:26><b>$kod</b></size>   <size:18><b>$nazev</b></size>; <<hlavicka>>
+!endprocedure
+
+' očíslovaný krok
+!procedure $krok($co, $jak="")
+!$CISLO = $CISLO + 1
+:<b><color:#607D8B>$CISLO</color>  $co</b>  $jak;
+!endprocedure
+
+' řádek bez čísla
+!procedure $bod($co, $jak="")
+-[hidden]->
+:<b>$co</b>  $jak;
+!endprocedure
+
+' barevné písmeno a text (přehled MARCH-PAWS)
+' $barva_jako: jako u $karta, např. "P" pro antibiotika (A z PAWS)
+!procedure $pismeno($kod, $co, $jak="", $barva_jako="")
+-[hidden]->
+!if ($barva_jako != "")
+!$b = $barva($barva_jako)
+!else
+!$b = $barva($kod)
+!endif
+:<back:$b><color:white><b> $kod </b></color></back>  <b>$co</b>  $jak;
+!endprocedure
+
+!procedure $blok($trida, $nadpis, $text)
+-[hidden]->
+:<b>$nadpis</b>  $text; <<$trida>>
+!endprocedure
+
+!procedure $kdy($text)
+$blok("kdy", $T_KDY, $text)
+!endprocedure
+!procedure $pozor($text)
+$blok("pozor", $T_POZOR, $text)
+!endprocedure
+!procedure $chyby($text)
+$blok("chyby", $T_CHYBY, $text)
+!endprocedure
+!procedure $tip($text)
+$blok("tip", $T_TIP, $text)
+!endprocedure
+!procedure $medik($text)
+$blok("medik", $T_MEDIK, $text)
+!endprocedure
+!procedure $detail($text)
+-[hidden]->
+:<color:#546E7A><size:12>$T_DETAIL $text</size></color>; <<volne>>
+!endprocedure
+
+' malý šedý popisek pod obrázek
+!procedure $popisek($text)
+-[hidden]->
+:<color:#546E7A><size:12>$text</size></color>; <<volne>>
+!endprocedure
+
+' obrázek ze složky obrazky/ ; velikost 0.10 až 0.36
+!procedure $obrazek($soubor, $velikost="0.2")
+-[hidden]->
+:<img:../../../obrazky/$soubor.png{scale=$velikost}>; <<volne>>
+!endprocedure

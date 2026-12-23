@@ -1,0 +1,13 @@
+@startuml
+!include ../jazyk.puml
+$karta("C.2", "Monitoring the casualty", "X")
+$kdy("After MARCH-PAWS until handover. Serious casualty every 5–10 minutes, others every 15 minutes.")
+$bod("Consciousness (AVPU)", "\n* **A** alert, knows who, where and when\n* **V** responds to voice\n* **P** responds to pain\n* **U** unresponsive")
+$bod("Pulse", "Count for a full minute. None at the wrist? Try the neck and think shock.")
+$obrazek("pulzy", "0.2")
+$bod("Breathing", "Look, listen, feel. Fewer than 8 a minute: card A.2. More than 20 and getting worse: card R.2.")
+$bod("Interventions", "Tourniquet holds, bandage is dry, seal sticks, catheter is in place, casualty is warm.")
+$bod("Write down values and time.", "The trend matters, not one number.")
+$chyby("\n* checking once and never again\n* not checking the tourniquet after loading on a litter")
+$pozor("Dropped a level on AVPU? Start again from M.")
+@enduml

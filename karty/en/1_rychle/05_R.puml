@@ -1,0 +1,11 @@
+@startuml
+!include ../jazyk.puml
+$karta("R", "Respiration")
+$krok("Expose the chest.", "Check front, sides and back.")
+$krok("Open wound:", "chest seal, vented if you have one.")
+$krok("Breathing worse, or shock?", "Think tension pneumothorax. Burp the seal.")
+$krok("No better?", "Needle decompression on the injured side.")
+$krok("Still no better?", "New needle, other recommended site, same side.")
+$pozor("Never put the needle through a chest seal.")
+$detail("R.1 to R.3")
+@enduml

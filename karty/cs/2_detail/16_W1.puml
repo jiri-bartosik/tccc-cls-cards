@@ -1,0 +1,14 @@
+@startuml
+!include ../jazyk.puml
+$karta("W.1", "Rány a vyhřezlé břicho", "W")
+$kdy("Po dokončení MARCH. Hledej i rány, které jsi zatím neviděl.")
+$krok("Zkontroluj ošetřené rány.", "Krvácí znovu? Dotáhni, převaž nebo tamponuj 3 minuty.")
+$krok("Ostatní rány zakryj", "gázou a obvazem, i pahýl po amputaci.")
+$krok("Předmět v ráně", "nech na místě a znehybni ho.")
+$krok("Zkontroluj puls pod obvazem.", "Roste bolest, kůže bledne nebo modrá? Povol a převaž.")
+$obrazek("tlakovy_obvaz", "0.12")
+$bod("Vyhřezlé břišní orgány", "\n* krvácení zastav hemostatickou gázou na povrchu\n* zakryj vlhkým sterilním krytím nebo čistou nepropustnou fólií\n* fólii přilep ke kůži, například hrudním krytím\n* nic ústy")
+$pozor("Orgány nikdy netlač zpět.")
+$tip("Průhledná fólie ukáže nové krvácení bez odkrývání.")
+$medik("Vyhřezlé orgány, oplach a případné vrácení, předmět v ráně.")
+@enduml

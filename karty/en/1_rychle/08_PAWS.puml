@@ -1,0 +1,11 @@
+@startuml
+!include ../jazyk.puml
+$karta("PAWS", "Follow-on care")
+$pismeno("P", "Pain:", "CWMP if awake and able to swallow.")
+$pismeno("A", "Antibiotics:", "every open combat wound.", "P")
+$pismeno("W", "Wounds:", "cover them all. Burns dry, eye under a rigid shield.")
+$pismeno("S", "Splinting:", "joint above and below. Pulse before and after.")
+$bod("Write down", "every drug and time.")
+$pozor("PAWS only after MARCH. Ask about allergies.")
+$detail("P.1, W.1 to W.3, S.1")
+@enduml

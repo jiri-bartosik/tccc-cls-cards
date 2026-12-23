@@ -1,0 +1,15 @@
+@startuml
+!include ../jazyk.puml
+$karta("S.1", "Splints and fractures")
+$kdy("Pain and swelling, a snap, grating, changed shape or length, loss of pulse or feeling.")
+$krok("Treat the wound first.", "Then keep the limb still.")
+$krok("Check pulse, feeling and movement", "below the fracture.")
+$krok("Shape the splint", "on the healthy limb and pad the gaps.")
+$krok("Immobilise the joint above and below.")
+$obrazek("dlaha", "0.28")
+$krok("Check the pulse again.", "Gone? Loosen it and redo it.")
+$krok("CWMP,", "plus an antibiotic for an open fracture. Write it down.")
+$chyby("\n* splint too tight\n* one of the joints not immobilised\n* splint over an untreated wound")
+$tip("Tie an arm to the body with cravats. Splint before moving if the situation allows.")
+$medik("No pulse, open fracture, suspected pelvis or thigh.")
+@enduml

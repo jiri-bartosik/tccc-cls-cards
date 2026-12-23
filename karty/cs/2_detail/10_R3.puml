@@ -1,0 +1,14 @@
+@startuml
+!include ../jazyk.puml
+$karta("R.3", "Po dekompresi")
+$kdy("Hned po jehlové dekompresi a pak stále dokola.")
+$bod("Povedla se, když", "platí aspoň jedno:\n* dýchá se mu lépe\n* syčel unikající vzduch (v hluku neuslyšíš)\n* SpO2 stoupne na 90 % nebo víc, může to trvat minuty\n* vrátí se vědomí nebo puls na zápěstí")
+$krok("Nepomohla?", "Nová jehla, stejná strana, druhé doporučené místo.")
+$krok("Pomohla, ale zhoršilo se to?", "Nová jehla, stejné místo, hned vedle první.")
+$krok("Zvaž i druhou stranu", "podle mechanismu a nálezu.")
+$krok("Ani druhá nepomohla?", "Pokračuj na C a hledej krvácení a šok.")
+$krok("Poloha:", "při vědomí může sedět, v bezvědomí zotavovací.")
+$obrazek("ndc_jehla", "0.07")
+$tip("Katétr se může zalomit nebo ucpat. Návrat dušnosti ber vždy vážně.")
+$medik("Každá dekomprese. Raněný potřebuje urychlený odsun.")
+@enduml

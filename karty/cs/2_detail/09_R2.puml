@@ -1,0 +1,14 @@
+@startuml
+!include ../jazyk.puml
+$karta("R.2", "Tenzní pneumotorax a dekomprese")
+$kdy("Těžké poranění trupu nebo výbuch **a** aspoň jedno:\n* těžká nebo rostoucí dušnost či zrychlený dech\n* na jedné straně není slyšet dech\n* šok\n* SpO2 < 90 %, je-li oxymetr\n* zástava bez zjevně smrtelného zranění")
+$krok("Je tam krytí?", "Odlep okraj nebo ho sejmi.")
+$krok("Vyber místo na straně poranění:", "\n* **5. mezižebří** v přední axilární čáře, nebo\n* **2. mezižebří** ve střední klíční čáře, nikdy blíž ke středu než bradavka")
+$obrazek("ndc_mista", "0.14")
+$popisek("Zvýrazněno 2. a 5. mezižebří. Vpichuj až v uvedené čáře, ne u hrudní kosti.")
+$krok("Jehla 14G nebo 10G, délka asi 8 cm.", "Kolmo k hrudníku, těsně nad horní okraj dolního žebra.")
+$krok("Zaveď až po kónus", "a drž 5–10 sekund.")
+$krok("Vytáhni jehlu,", "katétr nech na místě. Zapiš čas.")
+$chyby("\n* pícháš skrz hrudní krytí\n* pícháš pod žebro, kde vedou cévy a nerv\n* jehla není zavedená celá")
+$pozor("Zástava po poranění trupu nebo výbuchu: dekomprese obou stran, než péči ukončíš.")
+@enduml

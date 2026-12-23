@@ -1,0 +1,12 @@
+@startuml
+!include ../jazyk.puml
+$karta("KIT", "Pre-mission check", "X")
+$bod("Tourniquet", "within reach of both hands")
+$bod("Bleeding:", "hemostatic gauze, gauze, pressure bandage")
+$bod("Breathing:", "NPA and lube, chest seal, 14G or 10G needle")
+$bod("Warmth:", "active and passive blanket")
+$bod("Other:", "CWMP, eye shield, splint, cravats, gloves")
+$bod("Records:", "TCCC card, permanent marker")
+$bod("Condition:", "packaging intact, in date")
+$pozor("Use the casualty's IFAK first, not your own.")
+@enduml

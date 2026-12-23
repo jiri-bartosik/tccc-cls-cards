@@ -1,0 +1,12 @@
+@startuml
+!include ../jazyk.puml
+$karta("KIT", "Kontrola před akcí", "X")
+$bod("Turniket", "po ruce, dosáhneš oběma rukama")
+$bod("Krvácení:", "hemostatická gáza, gáza, tlakový obvaz")
+$bod("Dech:", "NPA a gel, hrudní krytí, jehla 14G nebo 10G")
+$bod("Teplo:", "aktivní a pasivní deka")
+$bod("Ostatní:", "CWMP, oční kryt, dlaha, šátky, rukavice")
+$bod("Zápis:", "karta TCCC, permanentní fix")
+$bod("Stav:", "obal celý, expirace platná")
+$pozor("Nejdřív použij IFAK raněného, ne svůj.")
+@enduml

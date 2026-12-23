@@ -1,0 +1,15 @@
+@startuml
+!include ../jazyk.puml
+$karta("A.1", "Open airway and position")
+$kdy("Signs of obstruction:\n* agitation, struggling to breathe\n* snoring, gurgling\n* blood or an object in the mouth\n* severe facial injury")
+$krok("Remove only what you can see.", "No blind finger sweeps.")
+$krok("Tilt the head, lift the chin.", "Possible neck injury? Jaw thrust only.")
+$obrazek("zaklon_celist", "0.22")
+$krok("Conscious:", "let them choose the position, even sitting and leaning forward. Do not force them down.")
+$krok("Unconscious:", "recovery position, head tilted back, chin away from chest.")
+$obrazek("polohy", "0.27")
+$krok("Check often.", "The airway can change.")
+$chyby("\n* laying a casualty with a bleeding face on their back\n* leaving an unconscious casualty on their back unattended")
+$tip("Only a penetrating wound? The neck does not need to be immobilised.")
+$medik("Positioning does not clear it. They may need a surgical airway or suction.")
+@enduml

@@ -1,0 +1,11 @@
+@startuml
+!include ../jazyk.puml
+$karta("H", "Hypothermia and head")
+$krok("Insulate from the ground", "as soon as you can.")
+$krok("Wet clothes off,", "dry ones on. Keep their gear with them.")
+$krok("Heating blanket", "on the chest and in the armpits, never on bare skin.")
+$krok("Wrap the whole body,", "head too. Leave the face clear.")
+$krok("Head:", "check AVPU. Can't follow commands? Urgent evacuation.")
+$pozor("They get cold even in hot weather. Blood loss takes heat.")
+$detail("H.1, H.2")
+@enduml

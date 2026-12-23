@@ -1,0 +1,14 @@
+@startuml
+!include ../jazyk.puml
+$karta("H.2", "Head injury")
+$kdy("Blast within 50 m, vehicle crash, blow to the head or unwitnessed loss of consciousness.")
+$obrazek("hlava_vybuch", "0.13")
+$bod("Ask (HEADS):", "\n* **H** headache, vomiting\n* **E** ears ringing\n* **A** amnesia or loss of consciousness\n* **D** double vision, dizziness\n* **S** something is not right")
+$krok("Try a simple command:", "thumbs up, two fingers, blink.")
+$krok("Still can't do it more than 10 minutes after injury?", "Suspect severe brain injury. Urgent evacuation, surgery within 5 hours.")
+$krok("Guard A and R.", "Low oxygen and shock damage the brain further.")
+$krok("Open skull:", "cover the surface, press bleeding only gently. Put nothing inside.")
+$krok("AVPU every 5–10 minutes,", "and write it down.")
+$pozor("Not sure why they are confused? Treat it as hemorrhagic shock.")
+$medik("AVPU getting worse, repeated vomiting, seizures, unequal pupils or weak limbs.")
+@enduml

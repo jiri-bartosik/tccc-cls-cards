@@ -1,0 +1,16 @@
+@startuml
+!include ../jazyk.puml
+$karta("E.3", "Příprava k odsunu", "X")
+$kdy("Souběžně s ošetřením, ne až když přijíždí odsun.")
+$krok("Naložte ho na nosítka brzy.", "Izoluje od země a lépe se s ním hýbe.")
+$krok("Zajisti volné konce", "obvazů, dek a popruhů. Rotor je utrhne.")
+$obrazek("nositka", "0.13")
+$krok("Připoutej raněného", "a při dlouhém odsunu podlož.")
+$krok("Zbraň a výbušniny", "podle SOP. Zbraň vybij a zajisti.")
+$krok("Po naložení zkontroluj", "turnikety, obvazy, dýchání a teplo.")
+$krok("Předej MIST a kartu.", "Řekni, zda je stabilní.")
+$bod("Chodící raněný", "Ať si sám hlídá obvazy. Dezorientovaného nebo nevidomého veď.")
+$bod("Pád, havárie, výbuch", "Možné poranění páteře: drž tělo v ose a znehybni krk, je-li to možné.")
+$chyby("\n* všechny hlásíš jako Urgent a ti nejhorší pak čekají\n* na místě odsunu nikdo nedrží ostrahu")
+$tip("Po akci si řekněte: co bylo dobře, co špatně, co zlepšit.")
+@enduml

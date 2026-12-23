@@ -1,0 +1,17 @@
+@startuml
+!include ../jazyk.puml
+$karta("A.2", "Nosní vzduchovod a dýchací vak")
+$kdy("Raněný dýchá nedostatečně, například méně než 8 dechů za minutu, a horší se.")
+$bod("Nosní vzduchovod (NPA)")
+$krok("Vyber velikost", "a potři ho gelem na vodní bázi.")
+$krok("Zaváděj kolmo k obličeji,", "ne nahoru k čelu. Jemně otáčej.")
+$krok("Odpor?", "Netlač. Zkus druhou nosní dírku.")
+$obrazek("npa", "0.09")
+$bod("Dýchací vak s maskou (BVM)")
+$krok("Zakloň hlavu, masku přitiskni", "těsně na obličej. Ve dvou je to snazší.")
+$krok("Jeden vdech asi každých 6 sekund,", "tedy 10 za minutu. Stlač jen tolik, aby se hrudník zvedl.")
+$obrazek("bvm", "0.15")
+$pozor("NPA nezaváděj, když z nosu nebo uší teče čirá tekutina, ani při popálení dýchacích cest.")
+$chyby("\n* dýcháš příliš rychle a silně\n* maska netěsní")
+$medik("Potřebuje dýchat vakem. Medik přidá kyslík a měření.")
+@enduml

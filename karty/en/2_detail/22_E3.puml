@@ -1,0 +1,16 @@
+@startuml
+!include ../jazyk.puml
+$karta("E.3", "Preparing for evacuation", "X")
+$kdy("While you treat, not when the evacuation is already arriving.")
+$krok("Load them on a litter early.", "It insulates from the ground and makes moving easier.")
+$krok("Secure loose ends", "of bandages, blankets and straps. Rotor wash rips them off.")
+$obrazek("nositka", "0.13")
+$krok("Strap the casualty in", "and add padding for a long evacuation.")
+$krok("Weapon and explosives", "per SOP. Unload and make the weapon safe.")
+$krok("After loading, check", "tourniquets, bandages, breathing and warmth.")
+$krok("Hand over MIST and the card.", "Say whether they are stable.")
+$bod("Walking casualty", "They watch their own bandages. Guide anyone disoriented or unable to see.")
+$bod("Fall, crash, blast", "Possible spinal injury: keep the body in line and immobilise the neck if you can.")
+$chyby("\n* reporting everyone as Urgent, so the worst ones wait\n* nobody secures the pickup site")
+$tip("After action, talk it through: what went well, what went wrong, what to improve.")
+@enduml

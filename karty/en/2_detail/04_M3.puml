@@ -1,0 +1,14 @@
+@startuml
+!include ../jazyk.puml
+$karta("M.3", "Junctional bleeding")
+$kdy("Wound in the groin, armpit or neck, too close to the torso for a tourniquet.")
+$krok("Same basics every time:", "pack with hemostatic gauze, press 3 minutes, firm bandage.")
+$bod("Neck", "Run the bandage under the opposite armpit, never around the neck. Watch the airway.")
+$obrazek("junkce_krk", "0.24")
+$bod("Armpit", "Wrap across the chest and over the opposite shoulder. Tie the arm to the body with a cravat.")
+$obrazek("junkce_podpazi", "0.28")
+$bod("Groin", "Put a firm object (full bottle, boot) on the gauze and tighten a tourniquet over it. You may need to join two tourniquets.")
+$obrazek("junkce_trislo", "0.2")
+$chyby("\n* bandage slips during a move and nobody checks\n* pressure is released before the object is tight")
+$medik("Junctional tourniquet or iTClamp. Hold pressure until then.")
+@enduml

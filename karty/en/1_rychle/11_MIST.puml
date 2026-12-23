@@ -1,0 +1,12 @@
+@startuml
+!include ../jazyk.puml
+$karta("MIST", "Handover", "X")
+$bod("M", "Mechanism: what happened and when")
+$bod("I", "Injuries: what you found")
+$bod("S", "Signs: AVPU, pulse, breathing and their trend")
+$bod("T", "Treatment: interventions, drugs, times")
+$krok("TCCC card", "filled in and attached to the casualty.")
+$krok("Say first:", "stable or unstable.")
+$pozor("Always hand over the tourniquet time.")
+$detail("E.2, E.3")
+@enduml

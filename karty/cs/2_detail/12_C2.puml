@@ -1,0 +1,13 @@
+@startuml
+!include ../jazyk.puml
+$karta("C.2", "Sledování raněného", "X")
+$kdy("Po dokončení MARCH-PAWS až do předání. Vážně raněný každých 5–10 minut, ostatní každých 15 minut.")
+$bod("Vědomí (AVPU)", "\n* **A** bdělý, ví kdo, kde a kdy\n* **V** reaguje na hlas\n* **P** reaguje na bolest\n* **U** nereaguje")
+$bod("Puls", "Počítej celou minutu. Není na zápěstí? Zkus krk a mysli na šok.")
+$obrazek("pulzy", "0.2")
+$bod("Dech", "Dívej se, poslouchej, sahej. Méně než 8 za minutu: karta A.2. Víc než 20 a horší se: karta R.2.")
+$bod("Zásahy", "Turniket drží, obvaz neprosakuje, krytí lepí, katétr je na místě, raněný je v teple.")
+$bod("Zapiš hodnoty a čas.", "Důležitý je vývoj, ne jedno číslo.")
+$chyby("\n* jednou zkontroluješ a dál se nedíváš\n* po naložení na nosítka nezkontroluješ turniket")
+$pozor("Klesne o stupeň v AVPU? Začni znovu od M.")
+@enduml

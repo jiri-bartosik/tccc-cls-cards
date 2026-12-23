@@ -1,0 +1,14 @@
+@startuml
+!include ../jazyk.puml
+$karta("R.1", "Otevřené poranění hrudníku")
+$kdy("Rána na hrudníku a některý z příznaků:\n* nasávání nebo syčení při nádechu\n* pěna či bubliny u rány\n* vykašlávání krve, těžký dech\nNejsi si jistý? Ošetři ji jako otevřenou.")
+$krok("Odhal celý hrudník.", "Hledej i výstřel: záda, boky, podpaží.")
+$krok("Zakryj ránu dlaní v rukavici,", "než otevřeš krytí.")
+$krok("Otři kůži", "od krve a potu.")
+$krok("Nalep krytí s ventilem", "středem na ránu. Nemáš ho? Použij krytí bez ventilu.")
+$obrazek("hrudni_kryti", "0.13")
+$krok("Další rány", "ošetři v pořadí, v jakém je najdeš.")
+$krok("Poloha:", "při vědomí jak se mu dobře dýchá, v bezvědomí zotavovací.")
+$krok("Sleduj dech.", "Horší se? Odlep okraj krytí a pokračuj kartou R.2.")
+$chyby("\n* nenajdeš druhou ránu na zádech\n* krytí nedrží na mokré kůži\n* po nalepení už nekontroluješ")
+@enduml

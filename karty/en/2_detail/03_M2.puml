@@ -1,0 +1,15 @@
+@startuml
+!include ../jazyk.puml
+$karta("M.2", "Wound packing and pressure bandage")
+$kdy("Heavy external bleeding where a tourniquet will not work, or a wound that does not need one.")
+$krok("Press by hand into the wound", "while you get the gauze ready.")
+$krok("Pack the wound with hemostatic gauze", "down to the source. Keep the pressure on.")
+$obrazek("tamponada", "0.14")
+$krok("Press for at least 3 minutes.", "Time it.")
+$krok("Check.", "Still bleeding? Replace the gauze, or add another layer, and press for 3 minutes again.")
+$krok("Apply a pressure bandage", "tightly over the gauze and secure the end.")
+$krok("Check the pulse below the bandage.", "Gone, or skin cold, blue or numb? Loosen and rewrap.")
+$chyby("\n* gauze only lies on the surface\n* letting go before 3 minutes\n* not checking the bandage after a move")
+$tip("No hemostatic gauze? Use plain gauze or clean cloth and press.")
+$pozor("Do not pack the chest, abdomen or an open skull.")
+@enduml

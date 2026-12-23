@@ -1,0 +1,15 @@
+@startuml
+!include ../jazyk.puml
+$karta("E.2", "Karta TCCC (DD 1380)", "X")
+$kdy("Začni v TFC, jakmile je krvácení pod kontrolou. Doplňuj až do předání.")
+$obrazek("karta_tccc", "0.14")
+$krok("Kdo a kdy:", "jméno, jednotka, datum, čas, alergie.")
+$krok("Mechanismus a zranění:", "zaškrtni a zakresli do postavy.")
+$krok("Turnikety:", "která končetina, typ, čas.")
+$krok("Příznaky s časem:", "puls, dech, AVPU, bolest. Aspoň dvakrát.")
+$krok("Léčba:", "gáza, obvaz, krytí, dekomprese, NPA, zahřívání.")
+$krok("Léky:", "název, dávka, cesta, čas.")
+$krok("Připevni kartu", "viditelně k raněnému a řekni o ní při předání.")
+$chyby("\n* chybí čas turniketu\n* karta zůstane v kapse zachránce\n* propiska se v dešti rozmaže, použij permanentní fix")
+$tip("Karta TCCC je hotový podklad pro MIST.")
+@enduml

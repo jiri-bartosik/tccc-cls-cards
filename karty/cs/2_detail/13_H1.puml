@@ -1,0 +1,15 @@
+@startuml
+!include ../jazyk.puml
+$karta("H.1", "Prevence hypotermie")
+$kdy("Každý vážně raněný, hned po zástavě krvácení. I v létě.")
+$krok("Dej pod něj izolaci:", "karimatka, celta, deka. Země bere nejvíc tepla.")
+$krok("Mokré oblečení vyměň za suché.", "Ochranné vybavení nech na něm nebo u něj.")
+$krok("Aktivní hřejivá deka", "na přední stranu hrudníku a do podpaží. Neobtáčej ji kolem trupu.")
+$krok("Zabal ho do nepropustné vrstvy", "a co nejdřív přidej izolaci, například spací pytel.")
+$obrazek("zabaleni", "0.27")
+$krok("Zakryj hlavu,", "obličej nech volný. Chraň před větrem i při odsunu.")
+$krok("Nech přístup", "k turniketům a obvazům, ať je můžeš kontrolovat.")
+$chyby("\n* aktivní deka leží na holé kůži a popálí ho\n* začneš, až když se třese")
+$tip("Hřejivá deka potřebuje vzduch. Otevři ji včas. Ve velké výšce hřeje méně.")
+$pozor("Podchlazená krev se hůř sráží. Teplo pomáhá zastavit krvácení.")
+@enduml

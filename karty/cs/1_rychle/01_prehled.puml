@@ -1,0 +1,14 @@
+@startuml
+!include ../jazyk.puml
+$karta("CLS", "Postup MARCH-PAWS", "X")
+$pismeno("M", "Masivní krvácení", "zastav hned")
+$pismeno("A", "Dýchací cesty", "průchodné, poloha")
+$pismeno("R", "Dýchání", "hrudník, krytí, dekomprese")
+$pismeno("C", "Oběh", "kontrola turniketů, šok")
+$pismeno("H", "Hypotermie a hlava", "teplo, vědomí")
+$pismeno("P", "Bolest", "CWMP")
+$pismeno("A", "Antibiotika", "otevřená rána", "P")
+$pismeno("W", "Rány", "popáleniny, oko")
+$pismeno("S", "Dlahy", "puls před a po")
+$pozor("Zhorší se stav? Začni znovu od M.")
+@enduml

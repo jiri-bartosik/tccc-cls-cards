@@ -1,0 +1,15 @@
+@startuml
+!include ../jazyk.puml
+$karta("E.2", "TCCC card (DD 1380)", "X")
+$kdy("Start in TFC once bleeding is controlled. Keep adding until handover.")
+$obrazek("karta_tccc", "0.14")
+$krok("Who and when:", "name, unit, date, time, allergies.")
+$krok("Mechanism and injuries:", "tick them and mark them on the figure.")
+$krok("Tourniquets:", "which limb, type, time.")
+$krok("Signs with times:", "pulse, breathing, AVPU, pain. At least twice.")
+$krok("Treatment:", "packing, bandage, seal, decompression, NPA, warming.")
+$krok("Drugs:", "name, dose, route, time.")
+$krok("Attach the card", "where it can be seen and mention it at handover.")
+$chyby("\n* no tourniquet time\n* the card stays in the rescuer's pocket\n* pen smears in the rain, use a permanent marker")
+$tip("The TCCC card is your ready-made MIST.")
+@enduml

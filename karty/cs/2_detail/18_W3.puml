@@ -1,0 +1,14 @@
+@startuml
+!include ../jazyk.puml
+$karta("W.3", "Poranění oka", "W")
+$kdy("Podezření na průnik do oka:\n* krvácení z oka nebo kolem něj\n* předmět nebo střepina v oku\n* deformované oko, náhle horší vidění")
+$krok("Rychle ověř zrak:", "přečte text, spočítá prsty, vidí světlo? Zapiš to.")
+$krok("Přilož pevný oční kryt.", "Nesmí se dotýkat oka. Nemáš ho? Taktické brýle.")
+$obrazek("ocni_kryt", "0.1")
+$krok("Přilep šikmo", "přes čelo a tvář.")
+$krok("Zakryj jen zraněné oko.", "Obě jen tehdy, jsou-li zraněná obě.")
+$krok("Antibiotikum ústy", "co nejdřív a CWMP na bolest (P.1).")
+$chyby("\n* tlakový obvaz nebo gáza přímo na oko\n* vytahuješ předmět z oka")
+$pozor("Na oko nikdy netlač. Obsah oka může vytéct.")
+$medik("Každé podezření na průnik. Nemůže-li polykat, dá antibiotikum injekčně.")
+@enduml

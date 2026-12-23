@@ -1,0 +1,17 @@
+@startuml
+!include ../jazyk.puml
+$karta("A.2", "Nasal airway and bag-valve-mask")
+$kdy("Breathing is inadequate, for example fewer than 8 breaths a minute, and getting worse.")
+$bod("Nasopharyngeal airway (NPA)")
+$krok("Choose the size", "and coat it with water-based lube.")
+$krok("Insert straight back, perpendicular to the face,", "not up towards the forehead. Rotate gently.")
+$krok("Resistance?", "Do not force it. Try the other nostril.")
+$obrazek("npa", "0.09")
+$bod("Bag-valve-mask (BVM)")
+$krok("Tilt the head, seal the mask", "tightly on the face. Two people make it easier.")
+$krok("One breath about every 6 seconds,", "that is 10 a minute. Squeeze just enough to make the chest rise.")
+$obrazek("bvm", "0.15")
+$pozor("No NPA if clear fluid comes from the nose or ears, or if the airway is burned.")
+$chyby("\n* bagging too fast and too hard\n* mask leaks")
+$medik("Anyone who needs bagging. The medic adds oxygen and monitoring.")
+@enduml

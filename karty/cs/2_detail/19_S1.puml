@@ -1,0 +1,15 @@
+@startuml
+!include ../jazyk.puml
+$karta("S.1", "Dlahy a zlomeniny")
+$kdy("Bolest a otok, prasknutí, křupání, jiný tvar nebo délka končetiny, ztráta pulsu či citu.")
+$krok("Nejdřív ošetři ránu.", "Pak končetinu drž v klidu.")
+$krok("Zkontroluj puls, cit a pohyb", "pod zlomeninou.")
+$krok("Vytvaruj dlahu", "podle zdravé končetiny a vypolstruj mezery.")
+$krok("Zafixuj kloub nad i pod zlomeninou.")
+$obrazek("dlaha", "0.28")
+$krok("Znovu zkontroluj puls.", "Zmizel? Povol a udělej to znovu.")
+$krok("CWMP,", "u otevřené zlomeniny i antibiotikum. Zapiš.")
+$chyby("\n* příliš utažená dlaha\n* chybí fixace jednoho z kloubů\n* dlaha leží přes neošetřenou ránu")
+$tip("Paži připevni šátky k tělu. Dlahuj před přesunem, dovolí-li to situace.")
+$medik("Chybí puls, otevřená zlomenina, podezření na pánev nebo stehno.")
+@enduml

@@ -1,0 +1,6 @@
+*.puml text eol=lf
+*.py text eol=lf
+*.md text eol=lf
+*.png binary
+*.pdf binary
+LICENSE* text eol=lf

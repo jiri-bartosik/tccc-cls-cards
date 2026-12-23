@@ -1,0 +1,8 @@
+' Společné popisky pro češtinu
+!include ../../styl.puml
+!$T_KDY = "KDY"
+!$T_POZOR = "POZOR"
+!$T_CHYBY = "ČASTÉ CHYBY"
+!$T_TIP = "TIP"
+!$T_MEDIK = "PŘEDEJ MEDIKOVI"
+!$T_DETAIL = "Podrobně:"

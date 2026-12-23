@@ -1,0 +1,14 @@
+@startuml
+!include ../jazyk.puml
+$karta("9-LINE", "Evacuation request", "X")
+$bod("1", "Pickup location (grid)")
+$bod("2", "Frequency, call sign")
+$bod("3", "Number by precedence A, B, C, D, E")
+$bod("4", "Special equipment")
+$bod("5", "Number: L litter, A ambulatory")
+$bod("6", "Security of the site N, P, E, X")
+$bod("7", "Marking method")
+$bod("8", "Nationality and status")
+$bod("9", "CBRN")
+$pozor("Lines 1–5 launch the evacuation. Codes: E.1.")
+@enduml

@@ -1,0 +1,14 @@
+@startuml
+!include ../jazyk.puml
+$karta("R.2", "Tension pneumothorax and decompression")
+$kdy("Severe torso injury or blast **and** at least one:\n* severe or growing breathlessness or fast breathing\n* no breath sounds on one side\n* shock\n* SpO2 < 90 % if you have an oximeter\n* cardiac arrest without obviously fatal wounds")
+$krok("Chest seal on?", "Burp it or take it off.")
+$krok("Choose a site on the injured side:", "\n* **5th intercostal space** in the anterior axillary line, or\n* **2nd intercostal space** in the mid-clavicular line, never closer to the middle than the nipple")
+$obrazek("ndc_mista", "0.14")
+$popisek("Highlighted: 2nd and 5th intercostal spaces. Insert on the line given, not next to the breastbone.")
+$krok("14G or 10G needle, about 8 cm long.", "Perpendicular to the chest, just over the top edge of the lower rib.")
+$krok("Insert to the hub", "and hold for 5–10 seconds.")
+$krok("Pull out the needle,", "leave the catheter in. Write the time.")
+$chyby("\n* going through a chest seal\n* going under a rib, where the vessels and nerve run\n* needle not fully inserted")
+$pozor("Arrest after torso trauma or blast: decompress both sides before you stop care.")
+@enduml

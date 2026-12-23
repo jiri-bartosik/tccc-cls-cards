@@ -1,0 +1,4 @@
+plantuml.jar
+.venv/
+__pycache__/
+.nahledy/

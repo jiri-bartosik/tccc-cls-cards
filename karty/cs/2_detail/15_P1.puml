@@ -1,0 +1,12 @@
+@startuml
+!include ../jazyk.puml
+$karta("P.1", "Bolest a antibiotika")
+$kdy("Raněný je při vědomí a polyká. Až po život zachraňujících úkonech.")
+$krok("Zeptej se na alergie", "a co už si vzal.")
+$krok("Podej CWMP (složení 2026):", "\n* **paracetamol** 1000–1300 mg, po 8 hodinách\n* **meloxikam** 15 mg, 1× denně\n* **suzetrigin** 100 mg jednou, pak 50 mg po 12 hodinách")
+$krok("Otevřená rána: antibiotikum.", "\n* **cefadroxil** 1 g, 1× denně\n* náhrada: **cefalexin** 500 mg po 6 hodinách")
+$krok("Zapiš lék, dávku a čas", "na kartu TCCC.")
+$pozor("Řiď se obsahem a návodem svého balíčku. Starší CWMP má moxifloxacin 400 mg, meloxikam 15 mg a paracetamol 2 × 650 mg. Antibiotikum pak už obsahuje.")
+$chyby("\n* podáš léky v bezvědomí nebo při poranění úst\n* podáš cokoli ústy při vyhřezlém břiše\n* zdvojíš dávku, protože první nikdo nezapsal")
+$medik("Silná bolest, nemůže polykat, alergie. Po silných lécích od medika odeber zbraň a sleduj dech.")
+@enduml

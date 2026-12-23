@@ -1,0 +1,11 @@
+@startuml
+!include ../jazyk.puml
+$karta("R", "Dýchání")
+$krok("Odhal hrudník.", "Prohlédni předek, boky i záda.")
+$krok("Otevřená rána:", "hrudní krytí, nejlépe s ventilem.")
+$krok("Horší se dech nebo šok?", "Mysli na tenzní pneumotorax. Odlep okraj krytí.")
+$krok("Nepomohlo?", "Jehlová dekomprese na straně poranění.")
+$krok("Stále nic?", "Nová jehla, druhé doporučené místo, stejná strana.")
+$pozor("Nikdy nepíchej skrz hrudní krytí.")
+$detail("R.1 až R.3")
+@enduml

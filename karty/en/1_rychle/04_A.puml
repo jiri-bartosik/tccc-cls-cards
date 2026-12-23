@@ -1,0 +1,11 @@
+@startuml
+!include ../jazyk.puml
+$karta("A", "Airway")
+$krok("Talking and breathing?", "Leave them in the position they choose. Sitting and leaning forward is fine.")
+$krok("See an obstruction?", "Remove only what you can see.")
+$krok("Unconscious:", "recovery position, head tilted back, chin away from chest.")
+$krok("Not breathing enough?", "Consider an NPA and ventilate with a BVM.")
+$krok("Check again", "after every move.")
+$pozor("Snoring, gurgling or a smashed face and no improvement? Medic now.")
+$detail("A.1, A.2")
+@enduml

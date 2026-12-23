@@ -1,0 +1,13 @@
+@startuml
+!include ../jazyk.puml
+$karta("CUF.1", "Přesun raněného pod palbou", "X")
+$kdy("Raněný se nemůže hýbat, palba je potlačena a taktická situace přesun dovolí.")
+$krok("Naplánuj trasu", "k nejbližšímu krytu, než vyběhneš. Urči, kdo kryje.")
+$krok("Řekni raněnému,", "co má dělat. Může se hýbat? Ať jde sám.")
+$krok("Život ohrožující krvácení", "zastav turniketem, je-li to takticky možné. Jinak nejdřív kryt.")
+$krok("Táhni nebo nes.", "Vyber techniku podle situace:\n* **za výstroj nebo paže:** rychlé, stačí madlo na vestě\n* **za krk (neck drag):** oba zůstanete nízko\n* **podepření:** jen raněný při vědomí\n* **ve dvou:** rychlejší, ale pod palbou jsou dva zachránci")
+$obrazek("cuf_pretah", "0.15")
+$krok("V krytu pokračuj", "od M. Turniket z CUF znovu zkontroluj.")
+$chyby("\n* běžíš k raněnému do palby\n* turniket máš na dně batohu\n* použiješ svůj turniket, i když má raněný vlastní")
+$tip("Ochrana páteře není pod palbou prioritou. Techniky trénuj s plnou výstrojí.")
+@enduml

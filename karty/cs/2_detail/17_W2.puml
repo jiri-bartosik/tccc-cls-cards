@@ -1,0 +1,15 @@
+@startuml
+!include ../jazyk.puml
+$karta("W.2", "Popáleniny", "W")
+$kdy("Nejdřív MARCH. Všechny zásahy lze provést i přes popálenou kůži.")
+$krok("Zastav hoření.", "\n* **oheň:** uhas, odstřihni oděv, přiškvařený nech\n* **proud:** vypni zdroj nebo odsuň nevodivým předmětem\n* **bílý fosfor:** ponoř do vody a drž vlhké")
+$krok("Sundej hodinky a prsteny.")
+$krok("Zakryj suchým sterilním krytím.", "Bílý fosfor vlhkým.")
+$obrazek("popaleniny", "0.26")
+$krok("Odhadni rozsah", "na desítky procent. Dlaň raněného je asi 1 %.\nHlava 9, každá paže 9, trup vpředu 18, trup vzadu 18, každá noha 18.")
+$obrazek("devitky", "0.1")
+$krok("Víc než 20 %?", "Zabal ho do hřejivé soupravy. Kryje i hřeje.")
+$pozor("Popálený obličej nebo kouř v uzavřeném prostoru: dýchací cesty mohou otéct. Nezaváděj NPA, volej medika.")
+$tip("Při vědomí a polyká? Do 30 % povrchu zvaž pití. Na bolest CWMP.")
+$medik("Víc než 20 % povrchu, obličej, bílý fosfor, elektrický proud.")
+@enduml

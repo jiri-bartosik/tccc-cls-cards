@@ -1,0 +1,11 @@
+@startuml
+!include ../jazyk.puml
+$karta("M", "Massive bleeding")
+$krok("Find the bleeding.", "Neck, armpits, groin, limbs, torso.")
+$krok("Limb: tourniquet", "on skin, 5–8 cm above the wound.")
+$krok("Still bleeding?", "Second tourniquet right beside the first.")
+$krok("Tourniquet won't fit?", "Pack with hemostatic gauze, press at least 3 min, pressure bandage.")
+$krok("Check:", "no bleeding, no pulse below the tourniquet. Write the time.")
+$pozor("A casualty can bleed out in under 3 minutes.")
+$detail("M.1 to M.4")
+@enduml

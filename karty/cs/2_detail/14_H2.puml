@@ -1,0 +1,14 @@
+@startuml
+!include ../jazyk.puml
+$karta("H.2", "Poranění hlavy")
+$kdy("Výbuch do 50 m, havárie vozidla, úder do hlavy nebo bezvědomí beze svědků.")
+$obrazek("hlava_vybuch", "0.13")
+$bod("Zeptej se (HEADS):", "\n* **H** bolest hlavy, zvracení\n* **E** zvonění v uších\n* **A** výpadek paměti nebo vědomí\n* **D** dvojité vidění, závrať\n* **S** něco není v pořádku")
+$krok("Zkus jednoduchý pokyn:", "palec nahoru, dva prsty, mrkni.")
+$krok("Nezvládne ho déle než 10 minut po úrazu?", "Podezření na těžké poranění mozku. Urgentní odsun, operace do 5 hodin.")
+$krok("Hlídej A a R.", "Nedostatek kyslíku a šok mozek dál poškozují.")
+$krok("Otevřená lebka:", "zakryj povrch, krvácení jen jemně přitlač. Nic nevkládej dovnitř.")
+$krok("AVPU každých 5–10 minut", "a zapiš.")
+$pozor("Nevíš, proč je zmatený? Ber to jako šok z krvácení.")
+$medik("Horší se vědomí, opakovaně zvrací, má křeče, nestejné zornice nebo slabost končetin.")
+@enduml

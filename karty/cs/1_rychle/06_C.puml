@@ -1,0 +1,11 @@
+@startuml
+!include ../jazyk.puml
+$karta("C", "Oběh a šok")
+$krok("Zkontroluj znovu", "turnikety, gázu i obvazy.")
+$krok("Turniket z CUF", "nahraď turniketem na kůži, je-li stále potřeba.")
+$krok("Hledej šok:", "zmatenost bez úrazu hlavy, slabý nebo žádný puls na zápěstí.")
+$krok("Šok?", "Zastav krvácení, zahřívej, volej medika, urychli odsun.")
+$krok("Čas turniketu", "na turniket i na kartu.")
+$pozor("Bolí pánev po výbuchu nebo nárazu? Nehýbej s ní, volej medika.")
+$detail("C.1, C.2, M.4")
+@enduml

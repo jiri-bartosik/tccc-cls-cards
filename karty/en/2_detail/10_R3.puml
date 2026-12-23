@@ -1,0 +1,14 @@
+@startuml
+!include ../jazyk.puml
+$karta("R.3", "After decompression")
+$kdy("Right after needle decompression, then again and again.")
+$bod("It worked if", "at least one is true:\n* breathing is easier\n* you heard air hiss out (not in loud noise)\n* SpO2 rises to 90 % or more, this can take minutes\n* consciousness or a wrist pulse returns")
+$krok("It did not help?", "New needle, same side, the other recommended site.")
+$krok("It helped, then got worse?", "New needle, same site, right beside the first.")
+$krok("Consider the other side too,", "based on mechanism and findings.")
+$krok("Second one failed as well?", "Go on to C and look for bleeding and shock.")
+$krok("Position:", "conscious may sit, unconscious in recovery position.")
+$obrazek("ndc_jehla", "0.07")
+$tip("The catheter can kink or clog. Always take returning breathlessness seriously.")
+$medik("Every decompression. The casualty needs rapid evacuation.")
+@enduml

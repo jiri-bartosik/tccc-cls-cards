@@ -1,0 +1,14 @@
+@startuml
+!include ../jazyk.puml
+$karta("R.1", "Open chest wound")
+$kdy("Chest wound with any of these:\n* sucking or hissing on breathing in\n* froth or bubbles at the wound\n* coughing blood, hard breathing\nNot sure? Treat it as open.")
+$krok("Expose the whole chest.", "Look for an exit wound: back, sides, armpits.")
+$krok("Cover the wound with a gloved hand", "while you open the seal.")
+$krok("Wipe the skin", "clean of blood and sweat.")
+$krok("Apply a vented chest seal", "centred on the wound. None? Use a non-vented seal.")
+$obrazek("hrudni_kryti", "0.13")
+$krok("More wounds:", "treat them in the order you find them.")
+$krok("Position:", "conscious as they breathe best, unconscious in recovery position.")
+$krok("Watch the breathing.", "Getting worse? Burp the seal and go to card R.2.")
+$chyby("\n* missing the second wound on the back\n* seal does not stick to wet skin\n* no more checks once the seal is on")
+@enduml

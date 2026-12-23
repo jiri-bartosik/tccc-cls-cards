@@ -1,0 +1,11 @@
+@startuml
+!include ../jazyk.puml
+$karta("M", "Masivní krvácení")
+$krok("Najdi krvácení.", "Krk, podpaží, třísla, končetiny, trup.")
+$krok("Končetina: turniket", "na kůži, 5–8 cm nad ránu.")
+$krok("Stále krvácí?", "Druhý turniket těsně vedle.")
+$krok("Turniket nejde?", "Hemostatická gáza do rány, tlak aspoň 3 min, tlakový obvaz.")
+$krok("Zkontroluj:", "nekrvácí, puls pod turniketem není. Zapiš čas.")
+$pozor("Vykrvácet lze za méně než 3 minuty.")
+$detail("M.1 až M.4")
+@enduml

@@ -1,0 +1,11 @@
+@startuml
+!include ../jazyk.puml
+$karta("MON", "Kontroluj stále", "X")
+$krok("Jak často:", "vážně raněný po 5–10 min, ostatní po 15 min.")
+$krok("Vědomí AVPU:", "bdělý, hlas, bolest, nereaguje.")
+$krok("Dech:", "dívej se, poslouchej, sahej. Počítej za minutu.")
+$krok("Puls:", "zápěstí, pak krk.")
+$krok("Zásahy:", "turniket, obvazy, krytí, jehla.")
+$pozor("Není plně bdělý nebo je v šoku? Odeber zbraň a vysílačku.")
+$detail("C.2")
+@enduml

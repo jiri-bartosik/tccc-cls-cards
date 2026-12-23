@@ -1,0 +1,11 @@
+@startuml
+!include ../jazyk.puml
+$karta("CUF", "Péče pod palbou", "X")
+$krok("Opětuj palbu, jdi do krytu.")
+$krok("Raněný bojuje dál,", "pokud může. Do krytu a ošetřit se sám.")
+$krok("Nechoď k němu,", "dokud není palba potlačena.")
+$krok("Turniket přes uniformu", "jasně nad krvácení. Nevidíš zdroj? Co nejvýš na končetině.")
+$krok("Přesuň ho do krytu.", "Hoří? Vyprosti a uhas.")
+$pozor("Teď jen turniket. Dýchací cesty až v TFC.")
+$detail("CUF.1, M.1")
+@enduml

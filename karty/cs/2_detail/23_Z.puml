@@ -1,0 +1,15 @@
+@startuml
+!include ../jazyk.puml
+$karta("Z.0", "Zkratky a barvy", "X")
+$bod("Barvy:", "Hlavička má barvu písmene MARCH. Žlutá je varování, červená časté chyby, zelená tip, šedá práce pro medika.")
+$bod("Fáze:", "**CUF** péče pod palbou, **TFC** taktická péče v poli, **TACEVAC** taktický odsun")
+$bod("Úrovně:", "**CLS** combat lifesaver, **medik** je zdravotník CMC nebo vyšší")
+$bod("Dech:", "**NPA** nosní vzduchovod, **BVM** dýchací vak s maskou, **SpO2** nasycení krve kyslíkem")
+$bod("Hrudník:", "**dekomprese** (NDC) vypuštění vzduchu jehlou, **tenzní pneumotorax** vzduch, který utlačuje plíci a srdce")
+$bod("Krvácení:", "**junkční** v místě, kde končetina nebo krk přechází v trup, **TXA** lék proti krvácení")
+$bod("Vědomí:", "**AVPU** bdělý, hlas, bolest, nereaguje")
+$bod("Léky:", "**CWMP** balíček léků pro raněného")
+$bod("Výbava:", "**IFAK** osobní lékárnička, v AČR INLEK")
+$bod("Zdroje:", "TCCC Guidelines 1. 5. 2026, kurz TCCC-CLS M1–M20, kompetence JTS 25. 1. 2024.")
+$pozor("Karty slouží k opakování. Nenahrazují výcvik, SOP jednotky ani pokyn medika.")
+@enduml

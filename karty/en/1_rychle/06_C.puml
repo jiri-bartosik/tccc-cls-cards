@@ -1,0 +1,11 @@
+@startuml
+!include ../jazyk.puml
+$karta("C", "Circulation and shock")
+$krok("Recheck", "tourniquets, gauze and bandages.")
+$krok("CUF tourniquet:", "replace with one on skin if still needed.")
+$krok("Look for shock:", "confusion without head injury, weak or no pulse at the wrist.")
+$krok("Shock?", "Stop bleeding, keep warm, call the medic, speed up evacuation.")
+$krok("Tourniquet time", "on the tourniquet and on the card.")
+$pozor("Pelvic pain after a blast or impact? Do not move the pelvis, call the medic.")
+$detail("C.1, C.2, M.4")
+@enduml

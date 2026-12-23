@@ -1,0 +1,11 @@
+@startuml
+!include ../jazyk.puml
+$karta("CUF", "Care Under Fire", "X")
+$krok("Return fire, take cover.")
+$krok("Casualty keeps fighting", "if able. Moves to cover, does self-aid.")
+$krok("Do not go to them", "until enemy fire is suppressed.")
+$krok("Tourniquet over the uniform,", "clearly above the bleeding. Can't see the source? As high as possible on the limb.")
+$krok("Move them to cover.", "On fire? Extract and put it out.")
+$pozor("Tourniquet only for now. Airway waits for TFC.")
+$detail("CUF.1, M.1")
+@enduml

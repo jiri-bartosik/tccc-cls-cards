@@ -1,0 +1,15 @@
+@startuml
+!include ../jazyk.puml
+$karta("W.2", "Burns", "W")
+$kdy("MARCH first. Every intervention can be done through burned skin.")
+$krok("Stop the burning.", "\n* **fire:** put it out, cut clothing away, leave what is stuck\n* **electricity:** switch it off or move them with a non-conductive object\n* **white phosphorus:** put it under water and keep it wet")
+$krok("Remove watch and rings.")
+$krok("Cover with a dry sterile dressing.", "White phosphorus with a wet one.")
+$obrazek("popaleniny", "0.26")
+$krok("Estimate the area", "to the nearest ten percent. The casualty's palm is about 1 %.\nHead 9, each arm 9, front of torso 18, back of torso 18, each leg 18.")
+$obrazek("devitky", "0.1")
+$krok("More than 20 %?", "Wrap them in the hypothermia kit. It covers and warms.")
+$pozor("Burned face or smoke in a closed space: the airway may swell. No NPA, call the medic.")
+$tip("Awake and able to swallow? Up to 30 % of body surface consider oral fluids. CWMP for pain.")
+$medik("More than 20 % of body surface, face, white phosphorus, electricity.")
+@enduml

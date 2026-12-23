@@ -1,0 +1,14 @@
+@startuml
+!include ../jazyk.puml
+$karta("M.3", "Junkční krvácení")
+$kdy("Rána v tříslech, podpaží nebo na krku, příliš blízko trupu pro turniket.")
+$krok("Vždy stejný základ:", "hemostatická gáza do rány, tlak 3 minuty, pevný obvaz.")
+$bod("Krk", "Obvaz veď přes protější podpaží, nikdy ne kolem krku. Hlídej dýchací cesty.")
+$obrazek("junkce_krk", "0.24")
+$bod("Podpaží", "Omotej přes hrudník a protější rameno. Paži připevni šátkem k tělu.")
+$obrazek("junkce_podpazi", "0.28")
+$bod("Tříslo", "Na gázu dej pevný předmět (plná láhev, bota) a stáhni ho turniketem přes ránu. Možná spojíš dva turnikety.")
+$obrazek("junkce_trislo", "0.2")
+$chyby("\n* obvaz se při přesunu posune a nikdo to nezkontroluje\n* tlak se uvolní, než je předmět stažený")
+$medik("Junkční turniket nebo iTClamp. Do té doby drž tlak.")
+@enduml

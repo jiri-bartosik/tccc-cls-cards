@@ -1,0 +1,15 @@
+@startuml
+!include ../jazyk.puml
+$karta("Z.0", "Abbreviations and colours", "X")
+$bod("Colours:", "The header has the colour of its MARCH letter. Yellow is a warning, red common mistakes, green a tip, grey medic's work.")
+$bod("Phases:", "**CUF** care under fire, **TFC** tactical field care, **TACEVAC** tactical evacuation")
+$bod("Levels:", "**CLS** combat lifesaver, **medic** means CMC or higher")
+$bod("Breathing:", "**NPA** nasopharyngeal airway, **BVM** bag-valve-mask, **SpO2** blood oxygen saturation")
+$bod("Chest:", "**decompression** (NDC) letting air out with a needle, **tension pneumothorax** trapped air pressing on lung and heart")
+$bod("Bleeding:", "**junctional** where a limb or the neck meets the torso, **TXA** drug against bleeding")
+$bod("Consciousness:", "**AVPU** alert, voice, pain, unresponsive")
+$bod("Drugs:", "**CWMP** combat wound medication pack")
+$bod("Kit:", "**IFAK** individual first aid kit, INLEK in the Czech Army")
+$bod("Sources:", "TCCC Guidelines 1. 5. 2026, TCCC-CLS course M1–M20, JTS skill sets 25. 1. 2024.")
+$pozor("The cards are for review. They do not replace training, unit SOP or a medic's orders.")
+@enduml

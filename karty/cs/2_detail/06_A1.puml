@@ -1,0 +1,15 @@
+@startuml
+!include ../jazyk.puml
+$karta("A.1", "Průchodnost a poloha")
+$kdy("Příznaky překážky:\n* neklid a námaha při dýchání\n* chrčení, bublání\n* krev nebo cizí předmět v ústech\n* těžké poranění obličeje")
+$krok("Odstraň jen viditelné předměty.", "Naslepo v ústech nehledej.")
+$krok("Zakloň hlavu a zvedni bradu.", "Možné poranění krku? Jen předsuň dolní čelist.")
+$obrazek("zaklon_celist", "0.22")
+$krok("Při vědomí:", "ať si sám zvolí polohu, i vsedě v předklonu. Do lehu ho nenuť.")
+$krok("V bezvědomí:", "zotavovací poloha, hlava v záklonu, brada od hrudníku.")
+$obrazek("polohy", "0.27")
+$krok("Kontroluj často.", "Stav dýchacích cest se mění.")
+$chyby("\n* položíš na záda raněného s krvácením v obličeji\n* v bezvědomí ho necháš na zádech bez dohledu")
+$tip("Jen průstřel nebo střepina? Krční páteř není nutné fixovat.")
+$medik("Překážku nezvládneš polohou. Může být nutná koniotomie nebo odsávání.")
+@enduml

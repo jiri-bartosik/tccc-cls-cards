@@ -1,0 +1,12 @@
+@startuml
+!include ../jazyk.puml
+$karta("P.1", "Pain and antibiotics")
+$kdy("Casualty is awake and can swallow. Only after life-saving interventions.")
+$krok("Ask about allergies", "and what they have already taken.")
+$krok("Give the CWMP (2026 contents):", "\n* **acetaminophen (paracetamol)** 1000–1300 mg, every 8 hours\n* **meloxicam** 15 mg, 1× a day\n* **suzetrigine** 100 mg once, then 50 mg every 12 hours")
+$krok("Open wound: antibiotic.", "\n* **cefadroxil** 1 g, 1× a day\n* alternative: **cephalexin** 500 mg every 6 hours")
+$krok("Write drug, dose and time", "on the TCCC card.")
+$pozor("Follow the contents and leaflet of your own pack. The older CWMP has moxifloxacin 400 mg, meloxicam 15 mg and acetaminophen 2 × 650 mg. It already includes the antibiotic.")
+$chyby("\n* giving pills to an unconscious casualty or one with a mouth injury\n* giving anything by mouth with exposed bowel\n* double dose because nobody wrote down the first")
+$medik("Severe pain, cannot swallow, allergy. After strong drugs from the medic, take their weapon and watch the breathing.")
+@enduml

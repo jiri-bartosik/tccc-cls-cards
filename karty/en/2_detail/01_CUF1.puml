@@ -1,0 +1,13 @@
+@startuml
+!include ../jazyk.puml
+$karta("CUF.1", "Moving a casualty under fire", "X")
+$kdy("The casualty cannot move, enemy fire is suppressed and the tactical situation allows it.")
+$krok("Plan the route", "to the nearest cover before you run. Decide who covers you.")
+$krok("Tell the casualty", "what to do. Able to move? They move on their own.")
+$krok("Life-threatening bleeding:", "tourniquet if tactically feasible. If not, cover first.")
+$krok("Drag or carry.", "Pick the technique for the situation:\n* **by the kit or arms:** fast, a vest drag handle is enough\n* **neck drag:** both of you stay low\n* **support carry:** conscious casualty only\n* **two-person:** faster, but exposes two rescuers")
+$obrazek("cuf_pretah", "0.15")
+$krok("In cover, continue", "from M. Recheck the CUF tourniquet.")
+$chyby("\n* running to the casualty into enemy fire\n* tourniquet at the bottom of your pack\n* using your own tourniquet when the casualty has one")
+$tip("Spine protection is not a priority under fire. Train the drags in full kit.")
+@enduml

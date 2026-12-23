@@ -1,0 +1,15 @@
+@startuml
+!include ../jazyk.puml
+$karta("M.4", "Kontrola a výměna turniketu")
+$kdy("V TFC, jakmile je situace bezpečná, a pak po každém přesunu.")
+$krok("Odhal ránu.", "Je turniket opravdu potřeba?")
+$krok("Je přes uniformu?", "Přilož nový na kůži 5–8 cm nad ránu. Teprve potom povol původní.")
+$krok("Krvácí nebo je puls pod turniketem?", "Dotáhni, nebo přidej druhý vedle.")
+$obrazek("distalni_pulz", "0.12")
+$bod("Výměna za obvaz (konverze)", "do 2 hodin, jen když platí všechno:\n* raněný není v šoku\n* ránu můžeš pečlivě sledovat\n* nejde o amputaci")
+$krok("Konverze:", "tamponáda, tlak 3 minuty, tlakový obvaz. Pak turniket pomalu povol a nech ho volně na místě.")
+$krok("Začne krvácet?", "Turniket hned znovu utáhni.")
+$krok("Zapiš", "čas přiložení, výměny i sejmutí.")
+$pozor("Po 2 hodinách turniket nech být. Konverze jen na pokyn medika.")
+$medik("Turniket déle než 2 hodiny, šok, amputace, nejistota.")
+@enduml

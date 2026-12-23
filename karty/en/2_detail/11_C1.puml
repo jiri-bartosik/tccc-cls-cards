@@ -1,0 +1,15 @@
+@startuml
+!include ../jazyk.puml
+$karta("C.1", "Hemorrhagic shock")
+$kdy("Key signs, one is enough:\n* confusion or altered consciousness without head injury\n* weak or no pulse at the wrist\nAlso: pale, cold, sweaty skin, fast breathing, thirst, nausea.")
+$obrazek("radialni_pulz", "0.1")
+$krok("Stop the bleeding.", "Check every tourniquet, packing and bandage.")
+$krok("Rule out tension pneumothorax", "if the torso is injured (R.2).")
+$krok("Warm them now.", "Insulate from the ground and wrap (H.1).")
+$krok("Call the medic and request urgent evacuation.")
+$krok("Take their weapon and radio.")
+$krok("Check", "AVPU, pulse and breathing every 5–10 minutes.")
+$tip("Not in shock, awake and able to swallow? They may drink. Not with exposed bowel.")
+$pozor("Do not wait for shock. You cannot stop bleeding inside the chest or abdomen, evacuation decides.")
+$medik("Blood, TXA, IV access. Pelvic binder for pelvic pain after impact or blast.")
+@enduml

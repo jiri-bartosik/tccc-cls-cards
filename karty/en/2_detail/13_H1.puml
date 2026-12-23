@@ -1,0 +1,15 @@
+@startuml
+!include ../jazyk.puml
+$karta("H.1", "Preventing hypothermia")
+$kdy("Every serious casualty, right after bleeding is controlled. In summer too.")
+$krok("Put insulation underneath:", "mat, poncho, blanket. The ground takes the most heat.")
+$krok("Swap wet clothes for dry.", "Keep protective gear on them or with them.")
+$krok("Active heating blanket", "on the front of the chest and in the armpits. Do not wrap it around the torso.")
+$krok("Wrap them in a waterproof layer", "and add insulation as soon as you can, such as a sleeping bag.")
+$obrazek("zabaleni", "0.27")
+$krok("Cover the head,", "leave the face clear. Protect from wind during evacuation too.")
+$krok("Keep access", "to tourniquets and bandages so you can check them.")
+$chyby("\n* active blanket on bare skin causes burns\n* starting only when they shiver")
+$tip("The heating blanket needs air. Open it early. At high altitude it heats less.")
+$pozor("Cold blood clots poorly. Warmth helps stop the bleeding.")
+@enduml

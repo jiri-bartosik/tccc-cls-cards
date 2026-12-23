@@ -1,0 +1,15 @@
+@startuml
+!include ../jazyk.puml
+$karta("M.4", "Tourniquet recheck and conversion")
+$kdy("In TFC as soon as it is safe, then after every move.")
+$krok("Expose the wound.", "Is the tourniquet really needed?")
+$krok("Is it over the uniform?", "Put a new one on skin 5–8 cm above the wound. Only then loosen the first.")
+$krok("Bleeding, or a pulse below?", "Tighten it, or add a second beside it.")
+$obrazek("distalni_pulz", "0.12")
+$bod("Conversion to a dressing", "within 2 hours, only if all are true:\n* casualty is not in shock\n* you can watch the wound closely\n* it is not an amputation")
+$krok("Convert:", "pack, press 3 minutes, pressure bandage. Then loosen the tourniquet slowly and leave it loose in place.")
+$krok("Bleeding starts?", "Tighten the tourniquet again at once.")
+$krok("Write down", "the time applied, converted and removed.")
+$pozor("After 2 hours leave the tourniquet alone. Convert only if a medic tells you to.")
+$medik("Tourniquet on for more than 2 hours, shock, amputation, any doubt.")
+@enduml

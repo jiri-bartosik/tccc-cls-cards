@@ -1,0 +1,12 @@
+@startuml
+!include ../jazyk.puml
+$karta("MIST", "Předání raněného", "X")
+$bod("M", "Mechanismus: co se stalo a kdy")
+$bod("I", "Zranění: co jsi našel")
+$bod("S", "Příznaky: vědomí, puls, dech, jejich vývoj")
+$bod("T", "Léčba: zásahy, léky, časy")
+$krok("Karta TCCC", "vyplněná a připevněná k raněnému.")
+$krok("Řekni nejdřív:", "stabilní, nebo nestabilní.")
+$pozor("Vždy předej čas turniketu.")
+$detail("E.2, E.3")
+@enduml

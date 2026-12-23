@@ -1,0 +1,15 @@
+@startuml
+!include ../jazyk.puml
+$karta("C.1", "Šok z krvácení")
+$kdy("Hlavní známky, stačí jedna:\n* zmatenost nebo porucha vědomí bez úrazu hlavy\n* slabý nebo žádný puls na zápěstí\nDále: bledá, studená a zpocená kůže, rychlý dech, žízeň, nevolnost.")
+$obrazek("radialni_pulz", "0.1")
+$krok("Zastav krvácení.", "Zkontroluj všechny turnikety, gázy a obvazy.")
+$krok("Vyluč tenzní pneumotorax,", "je-li poraněný trup (R.2).")
+$krok("Zahřívej hned.", "Izolace od země a zabalení (H.1).")
+$krok("Volej medika a žádej urgentní odsun.")
+$krok("Odeber zbraň a vysílačku.")
+$krok("Kontroluj", "vědomí, puls a dech každých 5–10 minut.")
+$tip("Není v šoku, je při vědomí a polyká? Může pít. Ne při vyhřezlém břiše.")
+$pozor("Na šok nečekej. Vnitřní krvácení do hrudníku nebo břicha sám nezastavíš, rozhoduje odsun.")
+$medik("Krev, TXA, žilní vstup. Pánevní pás při bolesti pánve po nárazu nebo výbuchu.")
+@enduml

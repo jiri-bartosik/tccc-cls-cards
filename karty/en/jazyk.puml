@@ -1,0 +1,8 @@
+' Shared labels for English
+!include ../../styl.puml
+!$T_KDY = "WHEN"
+!$T_POZOR = "WARNING"
+!$T_CHYBY = "COMMON MISTAKES"
+!$T_TIP = "TIP"
+!$T_MEDIK = "HAND OVER TO MEDIC"
+!$T_DETAIL = "Details:"

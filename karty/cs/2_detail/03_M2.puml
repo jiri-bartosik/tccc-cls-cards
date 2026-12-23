@@ -1,0 +1,15 @@
+@startuml
+!include ../jazyk.puml
+$karta("M.2", "Tamponáda a tlakový obvaz")
+$kdy("Silné zevní krvácení tam, kde turniket nejde použít, nebo rána, která turniket nepotřebuje.")
+$krok("Tlač rukou přímo do rány,", "než připravíš gázu.")
+$krok("Vyplň ránu hemostatickou gázou", "až ke zdroji krvácení. Tlak nepovoluj.")
+$obrazek("tamponada", "0.14")
+$krok("Tlač aspoň 3 minuty.", "Měř čas.")
+$krok("Zkontroluj.", "Krvácí dál? Gázu vyjmi a dej novou, nebo přidej další vrstvu a znovu tlač 3 minuty.")
+$krok("Přilož tlakový obvaz", "těsně přes gázu, konec zajisti.")
+$krok("Zkontroluj puls pod obvazem.", "Chybí, kůže je studená, modrá nebo necitlivá? Obvaz povol a převaž.")
+$chyby("\n* gáza leží jen na povrchu\n* povolíš tlak dřív než za 3 minuty\n* po přesunu obvaz nezkontroluješ")
+$tip("Nemáš hemostatikum? Použij obyčejnou gázu nebo čistou látku a tlač.")
+$pozor("Netamponuj hrudník, břicho ani otevřenou lebku.")
+@enduml

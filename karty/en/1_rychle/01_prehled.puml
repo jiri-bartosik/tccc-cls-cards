@@ -1,0 +1,14 @@
+@startuml
+!include ../jazyk.puml
+$karta("CLS", "MARCH-PAWS", "X")
+$pismeno("M", "Massive bleeding", "stop it now")
+$pismeno("A", "Airway", "open, position")
+$pismeno("R", "Respiration", "chest, seal, decompress")
+$pismeno("C", "Circulation", "recheck tourniquets, shock")
+$pismeno("H", "Hypothermia and head", "warmth, AVPU")
+$pismeno("P", "Pain", "CWMP")
+$pismeno("A", "Antibiotics", "open wound", "P")
+$pismeno("W", "Wounds", "burns, eye")
+$pismeno("S", "Splinting", "pulse before and after")
+$pozor("Getting worse? Start again from M.")
+@enduml

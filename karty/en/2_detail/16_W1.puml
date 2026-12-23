@@ -1,0 +1,14 @@
+@startuml
+!include ../jazyk.puml
+$karta("W.1", "Wounds and exposed bowel", "W")
+$kdy("After MARCH. Look for wounds you have not seen yet.")
+$krok("Check treated wounds.", "Bleeding again? Tighten, rewrap or pack for 3 minutes.")
+$krok("Cover all other wounds", "with gauze and a bandage, stumps too.")
+$krok("Object in the wound:", "leave it in and stabilise it.")
+$krok("Check the pulse below the bandage.", "More pain, skin pale or blue? Loosen and rewrap.")
+$obrazek("tlakovy_obvaz", "0.12")
+$bod("Exposed abdominal organs", "\n* stop bleeding with hemostatic gauze on the surface\n* cover with a moist sterile dressing or clean waterproof film\n* stick the film to the skin, for example with a chest seal\n* nothing by mouth")
+$pozor("Never push the organs back in.")
+$tip("Clear film shows new bleeding without uncovering.")
+$medik("Exposed organs, rinsing and any reduction, object in the wound.")
+@enduml

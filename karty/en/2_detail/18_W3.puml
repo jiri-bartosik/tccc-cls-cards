@@ -1,0 +1,14 @@
+@startuml
+!include ../jazyk.puml
+$karta("W.3", "Eye injury", "W")
+$kdy("Suspected penetrating eye injury:\n* bleeding from or around the eye\n* object or fragment in the eye\n* misshapen eye, sudden loss of vision")
+$krok("Quick vision check:", "can they read text, count fingers, see light? Write it down.")
+$krok("Put on a rigid eye shield.", "It must not touch the eye. None? Tactical eyewear.")
+$obrazek("ocni_kryt", "0.1")
+$krok("Tape it at an angle", "across forehead and cheek.")
+$krok("Cover only the injured eye.", "Both only if both are injured.")
+$krok("Oral antibiotic", "as soon as you can and CWMP for pain (P.1).")
+$chyby("\n* pressure bandage or gauze directly on the eye\n* pulling an object out of the eye")
+$pozor("Never press on the eye. Its contents can be forced out.")
+$medik("Any suspected penetration. If they cannot swallow, the medic injects the antibiotic.")
+@enduml

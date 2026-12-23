@@ -1,0 +1,11 @@
+@startuml
+!include ../jazyk.puml
+$karta("PAWS", "Následná péče")
+$pismeno("P", "Bolest:", "CWMP, je-li při vědomí a polyká.")
+$pismeno("A", "Antibiotika:", "každá otevřená bojová rána.", "P")
+$pismeno("W", "Rány:", "zakryj všechny. Popáleniny suše, oko pevným krytem.")
+$pismeno("S", "Dlahy:", "kloub nad i pod. Puls před a po.")
+$bod("Zapiš", "každý lék a čas.")
+$pozor("PAWS až po MARCH. Zeptej se na alergie.")
+$detail("P.1, W.1 až W.3, S.1")
+@enduml

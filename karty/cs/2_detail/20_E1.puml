@@ -1,0 +1,15 @@
+@startuml
+!include ../jazyk.puml
+$karta("E.1", "9-line: kódy", "X")
+$bod("1", "Souřadnice místa vyzvednutí, 8 míst")
+$bod("2", "Tvoje frekvence, volací znak a přípona")
+$bod("3  Priorita:", "\n* **A** Urgent: do 2 h, život, končetina, zrak\n* **B** Urgent Surgical: do 2 h na chirurgii\n* **C** Priority: do 4 h nebo se může zhoršit\n* **D** Routine: do 24 h\n* **E** Convenience: bez zdravotní nutnosti")
+$bod("4  Vybavení:", "**A** žádné, **B** jeřáb, **C** vyprošťovací, **D** ventilátor")
+$bod("5  Počet:", "**L** + počet ležících, **A** + počet chodících")
+$bod("6  Bezpečnost:", "**N** bez nepřítele, **P** možný, **E** v prostoru, opatrně, **X** nutný ozbrojený doprovod")
+$bod("7  Označení:", "**A** panely, **B** pyrotechnika, **C** dým, **D** žádné, **E** jiné")
+$bod("8  Status:", "**A** US voják, **B** US civilista, **C** voják mimo US, **D** civilista mimo US, **E** zajatec")
+$bod("9  CBRN:", "**C** chemické, **B** biologické, **R** radiologické, **N** jaderné")
+$tip("Připrav si celou zprávu dřív, než začneš vysílat. Mezi priority vlož slovo „break“.")
+$pozor("Formát, kódy a časy ověř podle SOP a rozkazu své jednotky.")
+@enduml

@@ -1,0 +1,14 @@
+@startuml
+!include ../jazyk.puml
+$karta("M.1", "Tourniquet")
+$kdy("Life-threatening limb bleeding:\n* blood spurts, pulses or keeps flowing\n* pool of blood, soaked uniform or bandage\n* amputation")
+$krok("Expose the wound", "and find the source. Use the casualty's tourniquet.")
+$krok("Place it on bare skin", "5–8 cm above the wound. Never over a joint.")
+$krok("Pull the strap as tight as you can,", "only then turn the windlass or work the ratchet.")
+$krok("Tighten until bleeding stops", "and the pulse below is gone. Secure the windlass.")
+$obrazek("turniket_kuze", "0.17")
+$krok("Not enough?", "Second tourniquet right beside the first.")
+$krok("Write the time", "on the tourniquet and the TCCC card.")
+$chyby("\n* waiting too long or not tightening enough\n* slack strap before turning the windlass\n* loosening it to let blood back into the limb\n* improvised tourniquet: pack and press instead")
+$tip("Stop the bleeding within 1 minute, have the tourniquet fully secured within 3 minutes.")
+@enduml

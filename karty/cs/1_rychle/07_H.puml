@@ -1,0 +1,11 @@
+@startuml
+!include ../jazyk.puml
+$karta("H", "Hypotermie a hlava")
+$krok("Izoluj od země", "co nejdřív.")
+$krok("Mokré pryč,", "suché na něj. Výstroj nech u něj.")
+$krok("Hřejivou deku", "na hrudník a do podpaží, ne na holou kůži.")
+$krok("Zabal celého,", "i hlavu. Obličej nech volný.")
+$krok("Hlava:", "zkontroluj AVPU. Neplní pokyny? Urgentní odsun.")
+$pozor("Podchladí se i v horku. Ztráta krve bere teplo.")
+$detail("H.1, H.2")
+@enduml

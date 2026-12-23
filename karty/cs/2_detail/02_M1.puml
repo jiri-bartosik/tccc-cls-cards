@@ -1,0 +1,14 @@
+@startuml
+!include ../jazyk.puml
+$karta("M.1", "Turniket")
+$kdy("Život ohrožující krvácení z končetiny:\n* krev stříká, pulzuje nebo stále teče\n* kaluž krve nebo prosáklá uniforma či obvaz\n* amputace")
+$krok("Odhal ránu", "a najdi zdroj. Použij turniket raněného.")
+$krok("Přilož na holou kůži", "5–8 cm nad ránu. Nikdy přes kloub.")
+$krok("Popruh utáhni co nejvíc,", "teprve potom toč vratidlem nebo utahuj ráčnu.")
+$krok("Dotahuj, dokud krvácení neustane", "a puls pod turniketem nezmizí. Zajisti vratidlo.")
+$obrazek("turniket_kuze", "0.17")
+$krok("Nestačí?", "Druhý turniket těsně vedle prvního.")
+$krok("Zapiš čas", "na turniket i na kartu TCCC.")
+$chyby("\n* čekáš příliš dlouho nebo utáhneš málo\n* popruh je volný už před točením vratidla\n* povoluješ ho, aby se končetina „prokrvila“\n* improvizovaný turniket: raději tamponuj a tlač")
+$tip("Krvácení zastav do 1 minuty, celý turniket zajisti do 3 minut.")
+@enduml

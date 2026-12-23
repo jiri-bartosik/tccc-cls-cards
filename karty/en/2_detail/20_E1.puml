@@ -1,0 +1,15 @@
+@startuml
+!include ../jazyk.puml
+$karta("E.1", "9-line: codes", "X")
+$bod("1", "Pickup grid, 8 digits")
+$bod("2", "Your frequency, call sign and suffix")
+$bod("3  Precedence:", "\n* **A** Urgent: within 2 h, life, limb, eyesight\n* **B** Urgent Surgical: within 2 h to surgery\n* **C** Priority: within 4 h or may get worse\n* **D** Routine: within 24 h\n* **E** Convenience: no medical necessity")
+$bod("4  Equipment:", "**A** none, **B** hoist, **C** extraction, **D** ventilator")
+$bod("5  Number:", "**L** + number of litter, **A** + number of ambulatory")
+$bod("6  Security:", "**N** no enemy, **P** possible enemy, **E** enemy in area, caution, **X** armed escort required")
+$bod("7  Marking:", "**A** panels, **B** pyrotechnics, **C** smoke, **D** none, **E** other")
+$bod("8  Status:", "**A** US military, **B** US civilian, **C** non-US military, **D** non-US civilian, **E** prisoner")
+$bod("9  CBRN:", "**C** chemical, **B** biological, **R** radiological, **N** nuclear")
+$tip("Have the whole message ready before you transmit. Say “break” between precedence categories.")
+$pozor("Check format, codes and times against your unit SOP and orders.")
+@enduml

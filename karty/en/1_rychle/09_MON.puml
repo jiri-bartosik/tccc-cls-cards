@@ -1,0 +1,11 @@
+@startuml
+!include ../jazyk.puml
+$karta("MON", "Keep checking", "X")
+$krok("How often:", "serious casualty every 5–10 min, others every 15 min.")
+$krok("AVPU:", "alert, voice, pain, unresponsive.")
+$krok("Breathing:", "look, listen, feel. Count for one minute.")
+$krok("Pulse:", "wrist, then neck.")
+$krok("Interventions:", "tourniquet, bandages, seal, needle.")
+$pozor("Not fully alert, or in shock? Take their weapon and radio.")
+$detail("C.2")
+@enduml
